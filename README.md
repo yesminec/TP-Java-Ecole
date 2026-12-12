@@ -22,6 +22,10 @@ Application pédagogique qui modélise les personnes d'un établissement
 
 Lancer la classe `Main` (Run As > Java Application).
 
+## Rapport
+
+Le rapport du TP (captures d'écran, lien GitHub, réponse à la question 11) se trouve dans le fichier `TP_Java_ChaabaYesmine.pdf`.
+
 ## Auteure
 
 Yesmine Chaaba
